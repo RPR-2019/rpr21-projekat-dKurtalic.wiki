@@ -19,3 +19,6 @@ S obzirom da sam sama predložila temu, slijedi moj opis rada aplikacije.
 Naziv aplikacije još nisam odabrala.
 
 Ukoliko imate pitanja i /ili dodatne zahtjeve, molim Vas da ih navedete.
+
+### Napomena:
+Iako je navedeno u specifikaciji da ce aplikacija imati ekran za log in sa username i password jos jednom samo da to naglasim.
